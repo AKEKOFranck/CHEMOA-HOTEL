@@ -1,0 +1,234 @@
+{
+  "restaurant": {
+    "name": "Chemoa",
+    "tagline": "Hôtel · Piscine · Restau"
+  },
+  "categories": [
+    {
+      "id": "apetizer",
+      "title": "Apetizer",
+      "items": [
+        { "name": "Aileron de poulet pané", "price": "6 000F" },
+        { "name": "Gésiers panés", "price": "6 000F" },
+        { "name": "Calamar crispy", "price": "7 000F" },
+        { "name": "Beignet de crevette", "price": "7 000F" }
+      ]
+    },
+    {
+      "id": "pates",
+      "title": "Nos pâtes",
+      "items": [
+        { "name": "Spaghetti aux légumes (Végétarien)", "price": "8 000F" },
+        { "name": "Spaghetti bolognaise", "price": "8 000F" },
+        { "name": "Spaghetti Carbonara", "price": "10 000F" },
+        { "name": "Spaghetti Chemoa", "price": "12 000F" }
+      ]
+    },
+    {
+      "id": "salades",
+      "title": "Nos salades",
+      "items": [
+        { "name": "Salade césar", "price": "10 000F" },
+        { "name": "Salade fraîcheur", "price": "10 000F" },
+        { "name": "Salade Chemoa", "price": "13 000F" }
+      ]
+    },
+    {
+      "id": "brochettes",
+      "title": "Nos brochettes",
+      "items": [
+        { "name": "Brochettes de filet de bœuf", "price": "13 000F" },
+        { "name": "Brochettes de calamar", "price": "13 000F" },
+        { "name": "Brochettes d'escargot / sautés", "price": "13 000F" },
+        { "name": "Brochettes de queue de bœuf", "price": "15 000F" },
+        { "name": "Brochettes fruits de mer mixte", "price": "20 000F" },
+        { "name": "Brochettes de gésier", "price": "10 000F" },
+        { "name": "Brochettes de porc", "price": "13 000F" }
+      ]
+    },
+    {
+      "id": "viandes",
+      "title": "Nos viandes",
+      "items": [
+        { "name": "Poulet (braisé ou grillé)", "price": "10 000F" },
+        { "name": "Poulet sauté", "price": "13 000F" },
+        { "name": "Poulet mayo", "price": "13 000F" },
+        { "name": "Poulet choukouya", "price": "15 000F" },
+        { "name": "Poulet sauce crème", "price": "15 000F" },
+        { "name": "Poulet pondeuse", "price": "15 000F" },
+        { "name": "Pintade", "price": "20 000F" },
+        { "name": "Caille aux 4 épices", "price": "13 000F" },
+        { "name": "Saucisse (bœuf ou porc)", "price": "10 000F" },
+        { "name": "Steak aux herbes", "price": "15 000F" },
+        { "name": "Choukouya de mouton", "price": "15 000F" },
+        { "name": "Entrecôte", "price": "18 000F" },
+        { "name": "Côte de bœuf", "price": "18 000F" },
+        { "name": "Lapin", "price": "25 000F" },
+        { "name": "Souris d'agneau", "price": "25 000F" },
+        { "name": "Gigot", "price": "25 000F" },
+        { "name": "Plateau de viande", "price": "60 000F" },
+        { "name": "Plateau de fruits de mer", "price": "80 000F" },
+        { "name": "Plateau mixte", "price": "110 000F" }
+      ]
+    },
+    {
+      "id": "mer",
+      "title": "Fruits de mer & poissons",
+      "items": [
+        { "name": "Pêche du jour (sole, machoirons, dorade, bar, carpe)", "price": "12 000F – 30 000F" },
+        { "name": "Gambas persillées à l'ail", "price": "18 000F" },
+        { "name": "Pavé de saumon ou mérou", "price": "18 000F" },
+        { "name": "Langouste au feu de bois", "price": "25 000F" },
+        { "name": "Soupe du pêcheur", "price": "30 000F" },
+        { "name": "Calamars sautés", "price": "15 000F" },
+        { "name": "Crevettes sautées", "price": "13 000F" },
+        { "name": "Homard Belle Vue", "price": "235 000F" }
+      ]
+    },
+    {
+      "id": "garnitures",
+      "title": "Nos garnitures",
+      "items": [
+        { "name": "Attiéké", "price": "1 000F" },
+        { "name": "Attiéké huile rouge", "price": "1 500F" },
+        { "name": "Alloco", "price": "1 500F" },
+        { "name": "Riz", "price": "1 500F" },
+        { "name": "Igname", "price": "1 500F" },
+        { "name": "Frites", "price": "1 500F" },
+        { "name": "Pommes de terre rissolées", "price": "2 500F" },
+        { "name": "Légumes sautés", "price": "2 500F" },
+        { "name": "Patate gratinée", "price": "3 000F" },
+        { "name": "Purée de pomme de terre", "price": "3 000F" }
+      ]
+    },
+    {
+      "id": "sauces",
+      "title": "Nos sauces",
+      "items": [
+        { "name": "Sauce à la crème champignon", "price": "3 000F" },
+        { "name": "Sauce poivre vert", "price": "3 000F" },
+        { "name": "Sauce Chemoa", "price": "3 000F" }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Nos desserts",
+      "items": [
+        { "name": "Crème brûlée", "price": "3 000F" },
+        { "name": "Ananas flambé au miel et gingembre", "price": "3 000F" },
+        { "name": "Flan", "price": "3 000F" },
+        { "name": "Crêpes (chocolat / vanille)", "price": "3 500F" },
+        { "name": "Gaufre", "price": "3 500F" }
+      ]
+    }
+  ],
+  "cocktailTiers": [
+    {
+      "id": "cocktails-sans-alcool",
+      "title": "Cocktails sans alcool",
+      "priceLabel": "Prix unique : 5 000F CFA",
+      "items": [
+        { "name": "Mojito / Passion / Ananas", "desc": "Feuille de menthe, citron vert, jus de citron, canne à sucre, Sprite" },
+        { "name": "Pinacolada", "desc": "Pure coco, Malibu, jus d'ananas, crème fraîche, sirop sucré" },
+        { "name": "Bora-Bora", "desc": "Jus passion, jus d'ananas, jus mangue, sirop grenadine" },
+        { "name": "Île Chemoa", "desc": "Pure passion, pure pêche, jus sucré, sirop grenadine" },
+        { "name": "Île de la Passion", "desc": "Pure passion, pure pêche, Sprite" },
+        { "name": "Tropical Coco de Chemoa", "desc": "Crème coco 3cl, sucre de canne 2cl, eau de coco 6cl" }
+      ]
+    },
+    {
+      "id": "cocktails-avec-alcool",
+      "title": "Cocktails avec alcool",
+      "priceLabel": "Prix unique : 8 000F CFA",
+      "items": [
+        { "name": "Tequila Sunrise", "desc": "Tequila, jus d'orange, sirop grenadine" },
+        { "name": "Caipirinha", "desc": "Cachaça, citron vert, sucre" },
+        { "name": "Crème chocolat de Chemoa", "desc": "Caramelo, sirop de caramel, citron, sirop d'orgeat, vodka" },
+        { "name": "Sex on the Beach", "desc": "Vodka, sirop de pêche, jus d'orange, jus cranberry" }
+      ]
+    },
+    {
+      "id": "cocktails-avec-alcool-premium",
+      "title": "Cocktails avec alcool premium",
+      "priceLabel": "Prix unique : 10 000F CFA",
+      "items": [
+        { "name": "Margarita", "desc": "Tequila, triple sec, jus de citron vert, canne à sucre, sel" },
+        { "name": "Maï Taï", "desc": "Rhum blanc, rhum ambré, triple sec, jus de citron vert, sirop d'orgeat" },
+        { "name": "Negroni", "desc": "Campari, Martini rouge, gin" },
+        { "name": "Blue Lagoon", "desc": "Vodka, jus de citron, curaçao bleu" }
+      ]
+    },
+    {
+      "id": "cocktails-champagne",
+      "title": "Cocktails avec champagne / prosecco",
+      "priceLabel": "Prix unique : 12 000F CFA",
+      "items": [
+        { "name": "Mimosa", "desc": "Jus d'orange, champagne" },
+        { "name": "Chemoa Sprit 2", "desc": "Aperol, eau de coco, champagne" },
+        { "name": "Porn Star", "desc": "Vodka, liqueur de passion, jus de citron, champagne" },
+        { "name": "Bosso Sprit 2", "desc": "Purée de fraise, champagne, jus de citron vert, feuille de menthe, Sprite" },
+        { "name": "Bellini", "desc": "Pure pêche, champagne" },
+        { "name": "Kir Royale", "desc": "Crème de cassis, champagne" },
+        { "name": "Cosmopolitain", "desc": "Vodka, Cointreau, jus de citron, cranberry" }
+      ]
+    }
+  ],
+  "tournees": [
+    { "name": "Red Label / Ricard / Gin", "price": "5 000F" },
+    { "name": "Rhum blanc ou ambré", "price": "5 000F" },
+    { "name": "Martini rouge ou blanc", "price": "6 000F" },
+    { "name": "Bailey's / Vodka / Tequila", "price": "6 000F" },
+    { "name": "Jack Daniel N°7", "price": "7 000F" },
+    { "name": "Black Label", "price": "8 000F" },
+    { "name": "Hennessy VS", "price": "10 000F" }
+  ],
+  "shots": [
+    { "name": "02 shots tequila", "price": "5 000F" },
+    { "name": "Rails shots", "price": "10 000F" }
+  ],
+  "beers": {
+    "priceLabel": "Prix unique : 2 000F CFA",
+    "items": ["Heineken", "Sombrero", "Guinness", "Budweiser", "Bock", "Desperados", "Beaufort", "Castel"]
+  },
+  "freshDrinks": [
+    { "priceLabel": "1 000F CFA", "items": ["Youki Pomme", "Youki Moka", "Youki Fanta", "World Cola", "Fanta", "Youzou", "Ivorio"] },
+    { "priceLabel": "1 500F CFA", "items": ["Eau minérale", "Orangina", "Coca-Cola", "Cody's", "Kabissa", "Sprite"] },
+    { "priceLabel": "2 000F CFA", "items": ["Bissap (jus d'hibiscus)", "Gnamankou (jus de gingembre)"] }
+  ],
+  "groupFormulas": [
+    {
+      "id": "tropical",
+      "title": "Tropical",
+      "price": "15 000 F / personne",
+      "sections": {
+        "Entrées": ["Salades tropicales"],
+        "Plats": ["Caille braisée au 4 épices", "Poulet braisé au 4 épices", "Carpe (braisée ou en soupe)"],
+        "Garnitures": ["Attiéké", "Alloco", "Riz"],
+        "Boissons": ["Eau minérale", "Sucreries"]
+      }
+    },
+    {
+      "id": "vagues",
+      "title": "Vagues",
+      "price": "18 000 F / personne",
+      "sections": {
+        "Entrées": ["Salades de saison", "Salade aux œufs de caille"],
+        "Plats": ["Poulet pondeuse kedjenou", "Dorade braisée", "Saucisse de bœuf", "Saucisse de porc"],
+        "Garnitures": ["Frites de pomme de terre", "Attiéké", "Alloco", "Riz"],
+        "Boissons": ["Eau minérale", "Sucreries"]
+      }
+    },
+    {
+      "id": "chemoa",
+      "title": "Chemoa",
+      "price": "30 000 F / personne",
+      "sections": {
+        "Entrées": ["Salade de fruits de mer", "Salade fraîcheur"],
+        "Plats": ["Fruits de mer sautés", "Poisson bar", "Brochettes de filet de bœuf", "Saucisse de porc", "Saucisse de bœuf"],
+        "Garnitures": ["Attiéké", "Alloco", "Frites de pomme de terre", "Riz", "Frites de patate douce"],
+        "Boissons": ["Cocktails non alcoolisés", "Eau minérale"],
+        "Desserts": ["Crêpe vanille", "Crème brûlée"]
+      }
+    }
+  ]
+}

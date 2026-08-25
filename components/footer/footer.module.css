@@ -1,0 +1,372 @@
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+  width: 100%;
+
+  background: #101010;
+
+  color: #fff;
+
+  border-top: 1px solid rgba(212, 180, 124, 0.2);
+}
+
+
+/* =========================================================
+   PARTIE HAUTE
+========================================================= */
+
+.footerTop {
+  width: 100%;
+
+  min-height: 430px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 80px 20px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+.footerLabel {
+  margin-bottom: 25px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 5px;
+
+  text-transform: uppercase;
+
+  color: #d4b47c;
+}
+
+
+.footerTop h2 {
+  margin: 0;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(90px, 15vw, 190px);
+
+  font-weight: 400;
+
+  line-height: 0.8;
+
+  letter-spacing: 12px;
+
+  color: #fff;
+}
+
+
+.footerTop p {
+  margin-top: 35px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 500;
+
+  letter-spacing: 4px;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.55);
+}
+
+
+/* =========================================================
+   PARTIE BASSE
+========================================================= */
+
+.footerBottom {
+  width: 100%;
+
+  min-height: 110px;
+
+  display: grid;
+
+  grid-template-columns: 1fr auto 1fr;
+
+  align-items: center;
+
+  gap: 30px;
+
+  padding: 25px 6%;
+}
+
+
+/* =========================================================
+   COPYRIGHT
+========================================================= */
+
+.copyright {
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.45);
+}
+
+
+/* =========================================================
+   LIENS
+========================================================= */
+
+.footerLinks {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 35px;
+}
+
+
+.footerLink {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 500;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+
+  text-decoration: none;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  transition: all 0.3s ease;
+}
+
+
+.footerLink svg {
+  font-size: 14px;
+
+  transition: transform 0.3s ease;
+}
+
+
+.footerLink .arrow {
+  font-size: 11px;
+
+  opacity: 0;
+
+  transform: translate(-5px, 5px);
+
+  transition: all 0.3s ease;
+}
+
+
+.footerLink:hover {
+  color: #d4b47c;
+}
+
+
+.footerLink:hover svg:first-child {
+  transform: translateY(-2px);
+}
+
+
+.footerLink:hover .arrow {
+  opacity: 1;
+
+  transform: translate(0, 0);
+}
+
+
+/* =========================================================
+   RETOUR EN HAUT
+========================================================= */
+
+.backTop {
+  justify-self: end;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 500;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+
+.backTop span {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 28px;
+  height: 28px;
+
+  border: 1px solid rgba(212, 180, 124, 0.5);
+
+  color: #d4b47c;
+
+  transition: all 0.3s ease;
+}
+
+
+.backTop:hover {
+  color: #d4b47c;
+}
+
+
+.backTop:hover span {
+  background: #d4b47c;
+
+  color: #111;
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   TABLETTE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .footerBottom {
+    grid-template-columns: 1fr;
+
+    justify-items: center;
+
+    text-align: center;
+
+    gap: 25px;
+
+    padding: 35px 20px;
+  }
+
+  .copyright {
+    order: 3;
+  }
+
+  .footerLinks {
+    order: 1;
+
+    flex-wrap: wrap;
+  }
+
+  .backTop {
+    order: 2;
+
+    justify-self: center;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .footerTop {
+    min-height: 350px;
+
+    padding: 70px 20px;
+  }
+
+  .footerTop h2 {
+    font-size: 80px;
+
+    letter-spacing: 7px;
+  }
+
+  .footerLabel {
+    font-size: 9px;
+
+    letter-spacing: 4px;
+  }
+
+  .footerTop p {
+    font-size: 9px;
+
+    letter-spacing: 3px;
+  }
+
+  .footerLinks {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+  }
+
+  .footerLink {
+    justify-content: center;
+
+    padding: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+}
+
+
+/* =========================================================
+   PETIT MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .footerTop h2 {
+    font-size: 65px;
+
+    letter-spacing: 5px;
+  }
+
+  .footerLinks {
+    grid-template-columns: 1fr;
+  }
+
+}

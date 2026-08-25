@@ -1,0 +1,1505 @@
+/* =========================================================
+   BASE
+========================================================= */
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #f7f4ee;
+
+  color: #171717;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background: #111;
+}
+
+
+.heroImage {
+  object-fit: cover;
+
+  z-index: 0;
+
+  transform: scale(1.02);
+}
+
+
+.heroOverlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.38) 0%,
+      rgba(0, 0, 0, 0.48) 45%,
+      rgba(0, 0, 0, 0.78) 100%
+    );
+}
+
+
+.heroContent {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(900px, 90%);
+
+  margin-top: 60px;
+
+  text-align: center;
+
+  color: #fff;
+}
+
+
+.eyebrow {
+  display: block;
+
+  margin-bottom: 25px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 6px;
+
+  text-transform: uppercase;
+
+  color: #d4b47c;
+}
+
+
+.heroContent h1 {
+  margin: 0;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(80px, 13vw, 170px);
+
+  font-weight: 400;
+
+  line-height: 0.82;
+
+  letter-spacing: 4px;
+
+  text-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+
+.heroContent h1 span {
+  display: block;
+
+  font-style: italic;
+
+  color: #d4b47c;
+}
+
+
+.heroContent > p {
+  max-width: 570px;
+
+  margin: 40px auto 0;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: rgba(255, 255, 255, 0.82);
+}
+
+
+.heroButton {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 35px;
+
+  padding: 16px 28px;
+
+  border: 1px solid rgba(212, 180, 124, 0.8);
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  text-decoration: none;
+
+  color: #fff;
+
+  transition: all 0.3s ease;
+}
+
+
+.heroButton svg {
+  font-size: 16px;
+
+  transition: transform 0.3s ease;
+}
+
+
+.heroButton:hover {
+  background: #d4b47c;
+
+  border-color: #d4b47c;
+
+  color: #111;
+}
+
+
+.heroButton:hover svg {
+  transform: translate(4px, -4px);
+}
+
+
+.heroBottom {
+  position: absolute;
+
+  z-index: 2;
+
+  bottom: 30px;
+
+  left: 5%;
+  right: 5%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.55);
+}
+
+
+/* =========================================================
+   LABEL COMMUN
+========================================================= */
+
+.label {
+  display: inline-block;
+
+  margin-bottom: 25px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  letter-spacing: 5px;
+
+  text-transform: uppercase;
+
+  color: #a8875a;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.intro {
+  width: 100%;
+
+  padding: 150px 20px;
+
+  background: #f7f4ee;
+}
+
+
+.introInner {
+  width: min(850px, 100%);
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+
+.intro h2 {
+  margin: 0 auto 40px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(55px, 7vw, 90px);
+
+  font-weight: 400;
+
+  line-height: 0.9;
+
+  color: #161616;
+}
+
+
+.intro h2 span {
+  display: block;
+
+  font-style: italic;
+
+  color: #a8875a;
+}
+
+
+.intro p {
+  max-width: 720px;
+
+  margin: 0 auto 20px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: #666;
+}
+
+
+/* =========================================================
+   PISCINE
+========================================================= */
+
+.pool {
+  width: 100%;
+
+  min-height: 850px;
+
+  display: grid;
+
+  grid-template-columns: 1.05fr 0.95fr;
+
+  gap: 90px;
+
+  align-items: center;
+
+  padding: 130px 8%;
+
+  background: #fff;
+}
+
+
+/* =========================================================
+   GALERIE PISCINE
+========================================================= */
+
+.poolGallery {
+  position: relative;
+
+  min-height: 650px;
+}
+
+
+.poolMainImage {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 78%;
+
+  height: 570px;
+
+  overflow: hidden;
+}
+
+
+.poolMainImage img,
+.poolSmallImage img,
+.experienceImage img {
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+
+.poolMainImage:hover img,
+.poolSmallImage:hover img,
+.experienceImage:hover img {
+  transform: scale(1.04);
+}
+
+
+.poolSmallImage {
+  position: absolute;
+
+  right: 0;
+
+  bottom: 0;
+
+  width: 40%;
+
+  height: 280px;
+
+  overflow: hidden;
+
+  border: 10px solid #fff;
+}
+
+
+.imageNumber {
+  position: absolute;
+
+  left: 10px;
+
+  bottom: 15px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: 80px;
+
+  line-height: 1;
+
+  color: rgba(168, 135, 90, 0.35);
+}
+
+
+/* =========================================================
+   CONTENU PISCINE
+========================================================= */
+
+.poolContent {
+  max-width: 600px;
+
+  align-self: center;
+}
+
+
+.poolContent h2 {
+  margin: 0 0 35px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(55px, 5vw, 80px);
+
+  font-weight: 400;
+
+  line-height: 0.9;
+
+  color: #171717;
+}
+
+
+.poolContent h2 span {
+  display: block;
+
+  font-style: italic;
+
+  color: #a8875a;
+}
+
+
+.poolContent p {
+  max-width: 560px;
+
+  margin: 0 0 20px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: #666;
+}
+
+
+.poolContent .highlight {
+  color: #333;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   INFO BOX
+========================================================= */
+
+.infoBox {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 35px;
+
+  padding: 20px;
+
+  border-left: 2px solid #b59668;
+
+  background: #f7f4ee;
+}
+
+
+.infoBox > svg {
+  flex-shrink: 0;
+
+  width: 25px;
+
+  height: 25px;
+
+  padding: 5px;
+
+  border-radius: 50%;
+
+  background: #b59668;
+
+  color: #fff;
+}
+
+
+.infoBox div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+
+.infoBox strong {
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  color: #222;
+}
+
+
+.infoBox span {
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 11px;
+
+  color: #777;
+}
+
+
+/* =========================================================
+   TARIFS
+========================================================= */
+
+.pricing {
+  width: 100%;
+
+  padding: 140px 8%;
+
+  background: #f7f4ee;
+}
+
+
+.sectionHeader {
+  max-width: 750px;
+
+  margin: 0 auto 70px;
+
+  text-align: center;
+}
+
+
+.sectionHeader h2 {
+  margin: 0 0 30px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(55px, 7vw, 90px);
+
+  font-weight: 400;
+
+  line-height: 0.9;
+
+  color: #171717;
+}
+
+
+.sectionHeader h2 span {
+  display: block;
+
+  color: #a8875a;
+
+  font-style: italic;
+}
+
+
+.sectionHeader > p {
+  max-width: 600px;
+
+  margin: auto;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: #666;
+}
+
+
+/* =========================================================
+   CARTES TARIFS
+========================================================= */
+
+.priceGrid {
+  width: min(1200px, 100%);
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+
+.priceCard {
+  position: relative;
+
+  min-height: 300px;
+
+  padding: 45px 35px;
+
+  background: #fff;
+
+  border: 1px solid rgba(168, 135, 90, 0.2);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+
+.priceCard:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+
+.cardNumber {
+  position: absolute;
+
+  top: 20px;
+
+  right: 25px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: 45px;
+
+  color: rgba(168, 135, 90, 0.18);
+}
+
+
+.priceCard h3 {
+  margin: 0 0 8px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: 40px;
+
+  font-weight: 500;
+
+  color: #171717;
+}
+
+
+.age {
+  margin: 0 0 40px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  letter-spacing: 1px;
+
+  color: #999;
+}
+
+
+.priceRow {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  border-top: 1px solid #eee;
+
+  padding-top: 25px;
+
+  gap: 20px;
+}
+
+
+.priceRow div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+
+.priceRow span {
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+
+  color: #999;
+}
+
+
+.priceRow strong {
+  font-family: var(--font-cormorant), serif;
+
+  font-size: 22px;
+
+  font-weight: 500;
+
+  color: #a8875a;
+}
+
+
+.priceNote {
+  width: min(700px, 100%);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin: 40px auto 0;
+
+  padding: 18px 20px;
+
+  background: rgba(168, 135, 90, 0.08);
+}
+
+
+.priceNote svg {
+  flex-shrink: 0;
+
+  color: #a8875a;
+}
+
+
+.priceNote p {
+  margin: 0;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  line-height: 1.6;
+
+  color: #666;
+}
+
+
+/* =========================================================
+   EXPERIENCE
+========================================================= */
+
+.experience {
+  width: 100%;
+
+  min-height: 750px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  background: #171717;
+}
+
+
+.experienceImage {
+  position: relative;
+
+  min-height: 650px;
+
+  overflow: hidden;
+}
+
+
+.experienceContent {
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  padding: 100px 10%;
+}
+
+
+.experienceContent .label {
+  color: #d4b47c;
+}
+
+
+.experienceContent h2 {
+  margin: 0 0 35px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(55px, 6vw, 85px);
+
+  font-weight: 400;
+
+  line-height: 0.9;
+
+  color: #fff;
+}
+
+
+.experienceContent h2 span {
+  display: block;
+
+  color: #d4b47c;
+
+  font-style: italic;
+}
+
+
+.experienceContent > p {
+  max-width: 520px;
+
+  margin: 0;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: rgba(255, 255, 255, 0.65);
+}
+
+
+.experienceFeatures {
+  display: flex;
+
+  gap: 40px;
+
+  margin-top: 45px;
+}
+
+
+.experienceFeatures div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 9px;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+
+  color: rgba(255, 255, 255, 0.7);
+}
+
+
+.experienceFeatures svg {
+  color: #d4b47c;
+
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   RÈGLES
+========================================================= */
+
+.rules {
+  position: relative;
+
+  width: 100%;
+
+  min-height: 900px;
+
+  padding: 140px 8%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background-image: url("/fondDetentes.jpeg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  overflow: hidden;
+}
+
+
+.rulesOverlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 5, 5, 0.93),
+      rgba(5, 5, 5, 0.82),
+      rgba(5, 5, 5, 0.7)
+    );
+}
+
+
+.rulesContent {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(950px, 100%);
+
+  color: #fff;
+}
+
+
+.rulesContent .label {
+  color: #d4b47c;
+}
+
+
+.rulesContent h2 {
+  margin: 0 0 30px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(55px, 7vw, 90px);
+
+  font-weight: 400;
+
+  line-height: 0.9;
+}
+
+
+.rulesContent h2 span {
+  display: block;
+
+  color: #d4b47c;
+
+  font-style: italic;
+}
+
+
+.rulesIntro {
+  max-width: 650px;
+
+  margin-bottom: 60px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* =========================================================
+   LISTE DES RÈGLES
+========================================================= */
+
+.rulesList {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  column-gap: 70px;
+
+  row-gap: 0;
+}
+
+
+.rule {
+  min-height: 85px;
+
+  display: grid;
+
+  grid-template-columns: 35px 20px 1fr;
+
+  align-items: center;
+
+  gap: 12px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+
+.ruleNumber {
+  font-family: var(--font-cormorant), serif;
+
+  font-size: 17px;
+
+  color: #d4b47c;
+}
+
+
+.rule > svg {
+  font-size: 13px;
+
+  color: #d4b47c;
+}
+
+
+.rule p {
+  margin: 0;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 10px;
+
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.72);
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.cta {
+  width: 100%;
+
+  padding: 140px 20px;
+
+  text-align: center;
+
+  background: #fff;
+}
+
+
+.cta h2 {
+  max-width: 900px;
+
+  margin: 0 auto 35px;
+
+  font-family: var(--font-cormorant), serif;
+
+  font-size: clamp(55px, 7vw, 95px);
+
+  font-weight: 400;
+
+  line-height: 0.9;
+
+  color: #171717;
+}
+
+
+.cta h2 span {
+  display: block;
+
+  color: #a8875a;
+
+  font-style: italic;
+}
+
+
+.cta > p {
+  max-width: 600px;
+
+  margin: 0 auto;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 13px;
+
+  line-height: 2;
+
+  color: #666;
+}
+
+
+/* =========================================================
+   BOUTONS CTA
+========================================================= */
+
+.ctaButtons {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 40px;
+}
+
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 16px 24px;
+
+  font-family: var(--font-montserrat), sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+
+.primaryButton {
+  background: #171717;
+
+  border: 1px solid #171717;
+
+  color: #fff;
+}
+
+
+.primaryButton:hover {
+  background: #a8875a;
+
+  border-color: #a8875a;
+
+  color: #fff;
+}
+
+
+.secondaryButton {
+  border: 1px solid #b59668;
+
+  color: #222;
+}
+
+
+.secondaryButton:hover {
+  background: #b59668;
+
+  border-color: #b59668;
+
+  color: #fff;
+}
+
+
+.primaryButton svg,
+.secondaryButton svg {
+  font-size: 15px;
+
+  transition: transform 0.3s ease;
+}
+
+
+.primaryButton:hover svg,
+.secondaryButton:hover svg {
+  transform: translate(3px, -3px);
+}
+
+
+/* =========================================================
+   TABLETTE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .pool {
+    grid-template-columns: 1fr;
+
+    gap: 70px;
+
+    padding: 100px 7%;
+  }
+
+
+  .poolGallery {
+    min-height: 600px;
+  }
+
+
+  .poolContent {
+    max-width: 750px;
+  }
+
+
+  .priceGrid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .priceCard {
+    min-height: auto;
+  }
+
+
+  .experience {
+    grid-template-columns: 1fr;
+  }
+
+
+  .experienceImage {
+    min-height: 550px;
+  }
+
+
+  .experienceContent {
+    padding: 100px 8%;
+  }
+
+
+  .rulesList {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .hero {
+    min-height: 90vh;
+  }
+
+
+  .heroContent {
+    margin-top: 30px;
+  }
+
+
+  .heroContent h1 {
+    font-size: clamp(70px, 20vw, 110px);
+
+    letter-spacing: 2px;
+  }
+
+
+  .heroContent > p {
+    font-size: 11px;
+
+    padding: 0 10px;
+  }
+
+
+  .heroBottom {
+    bottom: 20px;
+
+    left: 20px;
+    right: 20px;
+
+    font-size: 7px;
+  }
+
+
+  .heroBottom span:last-child {
+    display: none;
+  }
+
+
+  .intro {
+    padding: 100px 25px;
+  }
+
+
+  .intro h2 {
+    font-size: 55px;
+  }
+
+
+  .intro p {
+    font-size: 11px;
+
+    line-height: 1.9;
+  }
+
+
+  .pool {
+    padding: 90px 20px;
+
+    gap: 60px;
+  }
+
+
+  .poolGallery {
+    min-height: 470px;
+  }
+
+
+  .poolMainImage {
+    width: 82%;
+
+    height: 400px;
+  }
+
+
+  .poolSmallImage {
+    width: 45%;
+
+    height: 190px;
+
+    border-width: 6px;
+  }
+
+
+  .imageNumber {
+    font-size: 60px;
+  }
+
+
+  .poolContent h2 {
+    font-size: 55px;
+  }
+
+
+  .poolContent p {
+    font-size: 11px;
+  }
+
+
+  .pricing {
+    padding: 90px 20px;
+  }
+
+
+  .sectionHeader {
+    margin-bottom: 50px;
+  }
+
+
+  .sectionHeader h2 {
+    font-size: 58px;
+  }
+
+
+  .sectionHeader > p {
+    font-size: 11px;
+  }
+
+
+  .priceCard {
+    padding: 35px 25px;
+  }
+
+
+  .priceCard h3 {
+    font-size: 35px;
+  }
+
+
+  .experienceImage {
+    min-height: 450px;
+  }
+
+
+  .experienceContent {
+    padding: 80px 25px;
+  }
+
+
+  .experienceContent h2 {
+    font-size: 58px;
+  }
+
+
+  .experienceContent > p {
+    font-size: 11px;
+  }
+
+
+  .experienceFeatures {
+    gap: 20px;
+
+    flex-direction: column;
+  }
+
+
+  .rules {
+    min-height: auto;
+
+    padding: 100px 25px;
+  }
+
+
+  .rulesContent h2 {
+    font-size: 58px;
+  }
+
+
+  .rulesIntro {
+    font-size: 11px;
+
+    margin-bottom: 40px;
+  }
+
+
+  .rule {
+    grid-template-columns: 30px 15px 1fr;
+
+    min-height: 95px;
+
+    gap: 8px;
+  }
+
+
+  .rule p {
+    font-size: 9px;
+  }
+
+
+  .cta {
+    padding: 100px 25px;
+  }
+
+
+  .cta h2 {
+    font-size: 58px;
+  }
+
+
+  .cta > p {
+    font-size: 11px;
+  }
+
+
+  .ctaButtons {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+}
+
+
+/* =========================================================
+   PETIT MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .heroContent h1 {
+    font-size: 70px;
+  }
+
+
+  .heroButton {
+    padding: 14px 22px;
+  }
+
+
+  .poolGallery {
+    min-height: 390px;
+  }
+
+
+  .poolMainImage {
+    height: 330px;
+  }
+
+
+  .poolSmallImage {
+    height: 160px;
+  }
+
+
+  .poolContent h2,
+  .sectionHeader h2,
+  .experienceContent h2,
+  .rulesContent h2,
+  .cta h2 {
+    font-size: 50px;
+  }
+
+
+  .priceRow {
+    grid-template-columns: 1fr;
+  }
+
+
+  .priceRow div + div {
+    margin-top: 15px;
+  }
+
+}
