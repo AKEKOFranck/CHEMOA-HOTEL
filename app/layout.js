@@ -34,12 +34,12 @@ const siteConfig = {
   description:
     "Découvrez CHEMOA Hotel Piscine Restaurant, une adresse d'exception dédiée au séjour, à la gastronomie et à la détente. Profitez de nos chambres, de notre piscine, de notre restaurant et de nos expériences exclusives.",
 
-  url: "https://www.example.com",
+  url: "https://chemoa-hotel.vercel.app/",
 
   locale: "fr_FR",
 
   keywords: [
-    "CHEMOA Hotel",
+    "CHEMOA Hôtel",
     "CHEMOA Hotel Piscine Restaurant",
     "hôtel CHEMOA",
     "hôtel de luxe",
