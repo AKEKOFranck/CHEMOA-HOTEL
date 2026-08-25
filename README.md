@@ -1,6 +1,6 @@
 # File Tree: WEBHotel
 
-**Generated:** 8/25/2026, 1:10:30 AM
+**Generated:** 8/25/2026, 11:21:14 AM
 **Root Path:** `c:\Users\fm005\OneDrive\Desktop\WEBHotel`
 
 ```
@@ -20,6 +20,8 @@
     │   │   └── 🎨 page.module.css
     │   ├── 🎨 globals.css
     │   ├── 📄 layout.js
+    │   ├── 📄 not-found.js
+    │   ├── 🎨 not-found.module.css
     │   ├── 📄 page.js
     │   └── 🎨 page.module.css
     ├── 📁 components

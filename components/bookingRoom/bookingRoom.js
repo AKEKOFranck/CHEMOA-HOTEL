@@ -4,7 +4,7 @@ import { useState } from "react";
 import styles from "./bookingRoom.module.css";
 
 // Numéro WhatsApp de l'hôtel (format international, sans le 0 initial)
-const WHATSAPP_NUMBER = "2250789763083";
+const WHATSAPP_NUMBER = "2250779848484";
 
 export default function BookingRoom({ room, onClose }) {
   const [formData, setFormData] = useState({

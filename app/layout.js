@@ -388,7 +388,7 @@ const hotelSchema = {
     "@type": "ContactPoint",
 
     telephone:
-      "+33 7 62 68 28 58",
+      "+2250779848484",
 
     contactType:
       "customer service",

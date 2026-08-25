@@ -42,7 +42,7 @@ const footerLinks = [
 
   {
     title: "Contact",
-    href: "tel:+2250700000000",
+    href: "tel:+2250779848484",
     icon: FiPhone,
     external: false,
   },
